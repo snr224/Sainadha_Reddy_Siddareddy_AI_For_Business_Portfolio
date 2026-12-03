@@ -70,7 +70,7 @@ Text preprocessing, numerical text representation, and SMS spam classification.<
 
 All seven completed projects are available in the Google Drive portfolio below.<br>
 
-(https://drive.google.com/drive/folders/1pTxAgj9KOP2EGCwCzKACixw_vlOHZHU_?usp=sharing)
+https://drive.google.com/drive/folders/1pTxAgj9KOP2EGCwCzKACixw_vlOHZHU_?usp=sharing
 
 ---
 
